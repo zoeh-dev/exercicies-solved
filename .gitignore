@@ -1,0 +1,12 @@
+*pyc*
+.venv
+__pycache__/
+target/
+env/
+venv/
+.vscode*
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
